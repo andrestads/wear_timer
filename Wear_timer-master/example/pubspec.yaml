@@ -1,0 +1,24 @@
+name: wear_timer_example
+description: Example project for wear_timer package.
+
+publish_to: "none" # exemplo não será publicado
+
+version: 1.0.0+1
+
+environment:
+  sdk: "^3.8.0"
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  wear_timer:
+    path: ../
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
